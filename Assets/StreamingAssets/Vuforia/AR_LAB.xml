@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="Wmarker" size="0.020000 0.023176" />
+  </Tracking>
+</QCARConfig>
